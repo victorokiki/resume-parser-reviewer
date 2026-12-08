@@ -1,0 +1,23 @@
+Data Analyst - Fictional Co. (sample job description, invented for testing)
+
+About the role
+We are looking for a data analyst to turn operational data into decisions for our retail and logistics teams.
+
+Responsibilities
+- Build and maintain dashboards in Power BI or Tableau for finance and operations.
+- Design and analyse A/B tests for pricing and marketing experiments.
+- Write production-quality SQL and Python to clean, join and model data.
+- Maintain ETL pipelines and data quality checks.
+- Present findings to non-technical stakeholders.
+
+Requirements
+- 3+ years of experience with SQL and Python (pandas).
+- Solid statistics and forecasting background.
+- Advanced Excel.
+- Data visualization and stakeholder management skills.
+
+Nice to have
+- Snowflake or BigQuery.
+- dbt and Airflow.
+- Experience with AWS.
+- Looker.

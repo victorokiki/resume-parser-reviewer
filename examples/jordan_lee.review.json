@@ -1,0 +1,548 @@
+{
+  "score": 53.0,
+  "max_score": 100,
+  "deductions": [
+    {
+      "rule": "missing_section",
+      "title": "Missing core section",
+      "count": 1,
+      "penalty_each": 8,
+      "raw": 8,
+      "cap": 24,
+      "applied": 8
+    },
+    {
+      "rule": "bullet_no_metric",
+      "title": "Bullet without a number or result",
+      "count": 7,
+      "penalty_each": 2,
+      "raw": 14,
+      "cap": 14,
+      "applied": 14
+    },
+    {
+      "rule": "weak_verb",
+      "title": "Weak or passive opening",
+      "count": 5,
+      "penalty_each": 2,
+      "raw": 10,
+      "cap": 10,
+      "applied": 10
+    },
+    {
+      "rule": "long_bullet",
+      "title": "Overly long bullet",
+      "count": 1,
+      "penalty_each": 1,
+      "raw": 1,
+      "cap": 5,
+      "applied": 1
+    },
+    {
+      "rule": "inconsistent_dates",
+      "title": "Inconsistent date formats",
+      "count": 1,
+      "penalty_each": 4,
+      "raw": 4,
+      "cap": 4,
+      "applied": 4
+    },
+    {
+      "rule": "employment_gap",
+      "title": "Employment gap over threshold",
+      "count": 1,
+      "penalty_each": 3,
+      "raw": 3,
+      "cap": 9,
+      "applied": 3
+    },
+    {
+      "rule": "first_person",
+      "title": "First-person pronoun",
+      "count": 2,
+      "penalty_each": 1,
+      "raw": 2,
+      "cap": 5,
+      "applied": 2
+    },
+    {
+      "rule": "tech_spelling",
+      "title": "Misspelled tech term",
+      "count": 8,
+      "penalty_each": 1,
+      "raw": 8,
+      "cap": 5,
+      "applied": 5
+    }
+  ],
+  "findings": [
+    {
+      "rule": "missing_section",
+      "severity": "high",
+      "message": "No 'Education' section heading was found.",
+      "suggestion": "Add a clearly labelled 'Education' heading. Headings detected: About Me (L3), Work Experience (L5), Skills (L17), Projects (L19).",
+      "line": null,
+      "end_line": null,
+      "excerpt": "",
+      "penalty": 8,
+      "cite": "whole document"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 7,
+      "end_line": 7,
+      "excerpt": "Responsible for maintaining the company website using Javascript and React.",
+      "penalty": 2,
+      "cite": "L7"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 8,
+      "end_line": 8,
+      "excerpt": "Helped the team with bug fixes and code reviews.",
+      "penalty": 2,
+      "cite": "L8"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 9,
+      "end_line": 11,
+      "excerpt": "Worked on a REST API in Node.JS for the customer portal that I designed together with the backend team and the product managers, and which…",
+      "penalty": 2,
+      "cite": "L9-11"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 14,
+      "end_line": 14,
+      "excerpt": "Assisted senior developers with testing.",
+      "penalty": 2,
+      "cite": "L14"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 15,
+      "end_line": 15,
+      "excerpt": "Wrote scripts in Pyhton to automate data entry.",
+      "penalty": 2,
+      "cite": "L15"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 16,
+      "end_line": 16,
+      "excerpt": "Used Github for version control.",
+      "penalty": 2,
+      "cite": "L16"
+    },
+    {
+      "rule": "bullet_no_metric",
+      "severity": "medium",
+      "message": "Bullet has no number, percentage, money amount or scale.",
+      "suggestion": "Quantify the outcome (how much, how many, how fast, how often).",
+      "line": 21,
+      "end_line": 21,
+      "excerpt": "Built a personal blog with Django and deployed it on Heroku.",
+      "penalty": 2,
+      "cite": "L21"
+    },
+    {
+      "rule": "weak_verb",
+      "severity": "medium",
+      "message": "Bullet opens with weak phrasing: 'responsible for'.",
+      "suggestion": "Start with a strong action verb, e.g. Owned / Led / Delivered.",
+      "line": 7,
+      "end_line": 7,
+      "excerpt": "Responsible for maintaining the company website using Javascript and React.",
+      "penalty": 2,
+      "cite": "L7"
+    },
+    {
+      "rule": "weak_verb",
+      "severity": "medium",
+      "message": "Bullet opens with weak phrasing: 'helped'.",
+      "suggestion": "Start with a strong action verb, e.g. Contributed to / Built / Improved.",
+      "line": 8,
+      "end_line": 8,
+      "excerpt": "Helped the team with bug fixes and code reviews.",
+      "penalty": 2,
+      "cite": "L8"
+    },
+    {
+      "rule": "weak_verb",
+      "severity": "medium",
+      "message": "Bullet opens with weak phrasing: 'worked on'.",
+      "suggestion": "Start with a strong action verb, e.g. Built / Developed / Shipped.",
+      "line": 9,
+      "end_line": 11,
+      "excerpt": "Worked on a REST API in Node.JS for the customer portal that I designed together with the backend team and the product managers, and which…",
+      "penalty": 2,
+      "cite": "L9-11"
+    },
+    {
+      "rule": "weak_verb",
+      "severity": "medium",
+      "message": "Bullet opens with weak phrasing: 'assisted'.",
+      "suggestion": "Start with a strong action verb, e.g. Supported / Co-developed.",
+      "line": 14,
+      "end_line": 14,
+      "excerpt": "Assisted senior developers with testing.",
+      "penalty": 2,
+      "cite": "L14"
+    },
+    {
+      "rule": "weak_verb",
+      "severity": "medium",
+      "message": "Bullet opens with weak phrasing: 'used'.",
+      "suggestion": "Start with a strong action verb, e.g. Applied / Implemented.",
+      "line": 16,
+      "end_line": 16,
+      "excerpt": "Used Github for version control.",
+      "penalty": 2,
+      "cite": "L16"
+    },
+    {
+      "rule": "long_bullet",
+      "severity": "low",
+      "message": "Bullet is 40 words (limit 30).",
+      "suggestion": "Split it or cut to the action and the result.",
+      "line": 9,
+      "end_line": 11,
+      "excerpt": "Worked on a REST API in Node.JS for the customer portal that I designed together with the backend team and the product managers, and which…",
+      "penalty": 1,
+      "cite": "L9-11"
+    },
+    {
+      "rule": "inconsistent_dates",
+      "severity": "medium",
+      "message": "Dates use more than one format. Most use Mon YYYY; these differ: '03/2021' (MM/YYYY, L6). Lines: L6.",
+      "suggestion": "Pick one format (e.g. 'Jan 2021') and use it everywhere.",
+      "line": 6,
+      "end_line": 6,
+      "excerpt": "Web Developer, Initech Solutions 03/2021 - Present",
+      "penalty": 4,
+      "cite": "L6"
+    },
+    {
+      "rule": "employment_gap",
+      "severity": "medium",
+      "message": "20-month gap between 'Junior Developer' (ended Jun 2019) and 'Web Developer' (started 03/2021).",
+      "suggestion": "If the gap is intentional (study, travel, caregiving), a one-line note avoids questions.",
+      "line": 6,
+      "end_line": 6,
+      "excerpt": "Web Developer, Initech Solutions 03/2021 - Present",
+      "penalty": 3,
+      "cite": "L6"
+    },
+    {
+      "rule": "first_person",
+      "severity": "low",
+      "message": "First-person pronoun(s): I, My.",
+      "suggestion": "Drop pronouns; résumé bullets are implied first person.",
+      "line": 4,
+      "end_line": 4,
+      "excerpt": "I am a hard-working developer who loves to code. My goal is to join a company where I can grow.",
+      "penalty": 1,
+      "cite": "L4"
+    },
+    {
+      "rule": "first_person",
+      "severity": "low",
+      "message": "First-person pronoun(s): I.",
+      "suggestion": "Drop pronouns; résumé bullets are implied first person.",
+      "line": 9,
+      "end_line": 11,
+      "excerpt": "Worked on a REST API in Node.JS for the customer portal that I designed together with the backend team and the product managers, and which…",
+      "penalty": 1,
+      "cite": "L9-11"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Javascript' should be written 'JavaScript'.",
+      "suggestion": "Use the official spelling: JavaScript.",
+      "line": 7,
+      "end_line": 7,
+      "excerpt": "Responsible for maintaining the company website using Javascript and React.",
+      "penalty": 1,
+      "cite": "L7"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Node.JS' should be written 'Node.js'.",
+      "suggestion": "Use the official spelling: Node.js.",
+      "line": 9,
+      "end_line": 11,
+      "excerpt": "Worked on a REST API in Node.JS for the customer portal that I designed together with the backend team and the product managers, and which…",
+      "penalty": 1,
+      "cite": "L9-11"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Pyhton' should be written 'Python'.",
+      "suggestion": "Use the official spelling: Python.",
+      "line": 15,
+      "end_line": 15,
+      "excerpt": "Wrote scripts in Pyhton to automate data entry.",
+      "penalty": 1,
+      "cite": "L15"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Github' should be written 'GitHub'.",
+      "suggestion": "Use the official spelling: GitHub.",
+      "line": 16,
+      "end_line": 16,
+      "excerpt": "Used Github for version control.",
+      "penalty": 1,
+      "cite": "L16"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Javascript' should be written 'JavaScript'.",
+      "suggestion": "Use the official spelling: JavaScript.",
+      "line": 18,
+      "end_line": 18,
+      "excerpt": "Javascript, React, Node.JS, Pyhton, HTML, CSS, Github, SQL",
+      "penalty": 1,
+      "cite": "L18"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Node.JS' should be written 'Node.js'.",
+      "suggestion": "Use the official spelling: Node.js.",
+      "line": 18,
+      "end_line": 18,
+      "excerpt": "Javascript, React, Node.JS, Pyhton, HTML, CSS, Github, SQL",
+      "penalty": 1,
+      "cite": "L18"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Github' should be written 'GitHub'.",
+      "suggestion": "Use the official spelling: GitHub.",
+      "line": 18,
+      "end_line": 18,
+      "excerpt": "Javascript, React, Node.JS, Pyhton, HTML, CSS, Github, SQL",
+      "penalty": 1,
+      "cite": "L18"
+    },
+    {
+      "rule": "tech_spelling",
+      "severity": "low",
+      "message": "'Pyhton' should be written 'Python'.",
+      "suggestion": "Use the official spelling: Python.",
+      "line": 18,
+      "end_line": 18,
+      "excerpt": "Javascript, React, Node.JS, Pyhton, HTML, CSS, Github, SQL",
+      "penalty": 1,
+      "cite": "L18"
+    }
+  ],
+  "summary": {
+    "source": "jordan_lee.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "pages_estimated": false,
+    "nlp_backend": "spacy-blank-en",
+    "sections_found": [
+      "summary",
+      "experience",
+      "skills",
+      "projects"
+    ],
+    "jobs": 2,
+    "bullets_checked": 7,
+    "skills_listed": 8,
+    "contact_detected": [
+      "email",
+      "name",
+      "phone"
+    ]
+  },
+  "match": {
+    "match_score": 10.6,
+    "skill_coverage": 0.1111,
+    "weighted_skill_coverage": 0.1333,
+    "tfidf_cosine": 0.0243,
+    "tfidf_backend": "scikit-learn",
+    "matched": [
+      {
+        "skill": "Data Visualization",
+        "priority": "required",
+        "jd_line": 7,
+        "resume_lines": [
+          9
+        ]
+      },
+      {
+        "skill": "SQL",
+        "priority": "required",
+        "jd_line": 9,
+        "resume_lines": [
+          18
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "skill": "Power BI",
+        "priority": "required",
+        "jd_line": 7
+      },
+      {
+        "skill": "Tableau",
+        "priority": "required",
+        "jd_line": 7
+      },
+      {
+        "skill": "A/B Testing",
+        "priority": "required",
+        "jd_line": 8
+      },
+      {
+        "skill": "Python",
+        "priority": "required",
+        "jd_line": 9
+      },
+      {
+        "skill": "ETL",
+        "priority": "required",
+        "jd_line": 10
+      },
+      {
+        "skill": "pandas",
+        "priority": "required",
+        "jd_line": 14
+      },
+      {
+        "skill": "Statistics",
+        "priority": "required",
+        "jd_line": 15
+      },
+      {
+        "skill": "Forecasting",
+        "priority": "required",
+        "jd_line": 15
+      },
+      {
+        "skill": "Excel",
+        "priority": "required",
+        "jd_line": 16
+      },
+      {
+        "skill": "Stakeholder Communication",
+        "priority": "required",
+        "jd_line": 17
+      },
+      {
+        "skill": "Snowflake",
+        "priority": "preferred",
+        "jd_line": 20
+      },
+      {
+        "skill": "BigQuery",
+        "priority": "preferred",
+        "jd_line": 20
+      },
+      {
+        "skill": "dbt",
+        "priority": "preferred",
+        "jd_line": 21
+      },
+      {
+        "skill": "Airflow",
+        "priority": "preferred",
+        "jd_line": 21
+      },
+      {
+        "skill": "AWS",
+        "priority": "preferred",
+        "jd_line": 22
+      },
+      {
+        "skill": "Looker",
+        "priority": "preferred",
+        "jd_line": 23
+      }
+    ],
+    "missing_keywords": [
+      {
+        "term": "analyst",
+        "weight": 0.1415,
+        "jd_line": 1
+      },
+      {
+        "term": "maintain",
+        "weight": 0.1415,
+        "jd_line": 7
+      },
+      {
+        "term": "advanced",
+        "weight": 0.0836,
+        "jd_line": 16
+      },
+      {
+        "term": "analyse",
+        "weight": 0.0836,
+        "jd_line": 8
+      },
+      {
+        "term": "background",
+        "weight": 0.0836,
+        "jd_line": 15
+      },
+      {
+        "term": "build",
+        "weight": 0.0836,
+        "jd_line": 7
+      },
+      {
+        "term": "checks",
+        "weight": 0.0836,
+        "jd_line": 10
+      },
+      {
+        "term": "clean",
+        "weight": 0.0836,
+        "jd_line": 9
+      },
+      {
+        "term": "decisions",
+        "weight": 0.0836,
+        "jd_line": 4
+      },
+      {
+        "term": "description",
+        "weight": 0.0836,
+        "jd_line": 1
+      }
+    ],
+    "formula": "100 * (0.75 * weighted_skill_coverage + 0.25 * tfidf_cosine); required=2x, preferred=1x"
+  },
+  "llm": null
+}

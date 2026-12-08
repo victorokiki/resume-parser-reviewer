@@ -1,0 +1,447 @@
+{
+  "source": {
+    "name": "alex_rivera.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "pages_estimated": false,
+    "word_count": 287,
+    "nlp_backend": "spacy-blank-en"
+  },
+  "contact": {
+    "email": {
+      "present": true,
+      "line": 2,
+      "value": "a***@example.com"
+    },
+    "phone": {
+      "present": true,
+      "line": 2,
+      "value": "***-42"
+    },
+    "website": {
+      "present": true,
+      "line": 2,
+      "value": "[redacted]"
+    },
+    "name": {
+      "present": true,
+      "line": 1,
+      "value": "[redacted]"
+    }
+  },
+  "sections": {
+    "summary": {
+      "heading": "SUMMARY",
+      "heading_line": 3,
+      "line_range": [
+        3,
+        5
+      ],
+      "text": [
+        "Data analyst with 6 years of experience turning messy operational data into dashboards and forecasts that",
+        "drive decisions. Skilled in SQL, Python and Power BI."
+      ]
+    },
+    "experience": {
+      "heading": "EXPERIENCE",
+      "heading_line": 6,
+      "line_range": [
+        6,
+        25
+      ],
+      "text": [
+        "Senior Data Analyst — Northwind Analytics",
+        "Toronto, ON | Jan 2021 – Present",
+        "Built a demand-forecasting model in Python (scikit-learn) that reduced forecast error by 18% across 40 product lines.",
+        "Automated 12 weekly Excel reports into a Power BI dashboard, saving the finance team about 15 hours per week.",
+        "Led a team of 3 analysts to migrate 200+ SQL queries from SQL Server to Snowflake with zero reporting downtime.",
+        "Designed an A/B testing framework used for 25 pricing experiments, lifting average order value by 4.2%.",
+        "Data Analyst — Contoso Retail",
+        "Toronto, ON | Jun 2018 – Dec 2020",
+        "Developed ETL pipelines in Airflow that processed 2 million transactions per day with 99.9% on-time delivery.",
+        "Created customer segmentation using k-means clustering, increasing email campaign conversion by 11%.",
+        "Partnered with 5 regional managers to define KPIs and reduced ad-hoc report requests by 30%.",
+        "Junior Data Analyst — Fabrikam Logistics",
+        "Mississauga, ON | Jul 2016 – May 2018",
+        "Cleaned and reconciled shipment data for 1,200 daily orders, cutting billing disputes by 22%.",
+        "Presented monthly operations metrics to leadership using Tableau."
+      ]
+    },
+    "education": {
+      "heading": "EDUCATION",
+      "heading_line": 26,
+      "line_range": [
+        26,
+        28
+      ],
+      "text": [
+        "B.Sc. in Statistics — Example University",
+        "Sep 2012 – Apr 2016"
+      ]
+    },
+    "skills": {
+      "heading": "SKILLS",
+      "heading_line": 29,
+      "line_range": [
+        29,
+        33
+      ],
+      "text": [
+        "Languages: Python, SQL, R",
+        "Tools: Power BI, Tableau, Excel, Airflow, Git",
+        "Data: pandas, NumPy, scikit-learn, Snowflake, SQL Server, PostgreSQL",
+        "Methods: Statistics, Forecasting, A/B Testing, Data Visualization, ETL"
+      ]
+    },
+    "projects": {
+      "heading": "PROJECTS",
+      "heading_line": 34,
+      "line_range": [
+        34,
+        36
+      ],
+      "text": [
+        "Transit Ridership Forecast (personal project)",
+        "Built a time-series model on 5 years of open transit data with a mean absolute percentage error of 7%."
+      ]
+    },
+    "certifications": {
+      "heading": "CERTIFICATIONS",
+      "heading_line": 37,
+      "line_range": [
+        37,
+        38
+      ],
+      "text": [
+        "Power BI Data Analyst certification (2022)"
+      ]
+    }
+  },
+  "experience": [
+    {
+      "title": "Senior Data Analyst",
+      "employer": "Northwind Analytics",
+      "location": "Toronto, ON",
+      "start": "2021-01",
+      "end": "present",
+      "start_raw": "Jan 2021",
+      "end_raw": "Present",
+      "line": 7,
+      "bullets": [
+        {
+          "line": 9,
+          "text": "Built a demand-forecasting model in Python (scikit-learn) that reduced forecast error by 18% across 40 product lines."
+        },
+        {
+          "line": 11,
+          "text": "Automated 12 weekly Excel reports into a Power BI dashboard, saving the finance team about 15 hours per week."
+        },
+        {
+          "line": 13,
+          "text": "Led a team of 3 analysts to migrate 200+ SQL queries from SQL Server to Snowflake with zero reporting downtime."
+        },
+        {
+          "line": 15,
+          "text": "Designed an A/B testing framework used for 25 pricing experiments, lifting average order value by 4.2%."
+        }
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "employer": "Contoso Retail",
+      "location": "Toronto, ON",
+      "start": "2018-06",
+      "end": "2020-12",
+      "start_raw": "Jun 2018",
+      "end_raw": "Dec 2020",
+      "line": 16,
+      "bullets": [
+        {
+          "line": 18,
+          "text": "Developed ETL pipelines in Airflow that processed 2 million transactions per day with 99.9% on-time delivery."
+        },
+        {
+          "line": 20,
+          "text": "Created customer segmentation using k-means clustering, increasing email campaign conversion by 11%."
+        },
+        {
+          "line": 21,
+          "text": "Partnered with 5 regional managers to define KPIs and reduced ad-hoc report requests by 30%."
+        }
+      ]
+    },
+    {
+      "title": "Junior Data Analyst",
+      "employer": "Fabrikam Logistics",
+      "location": "Mississauga, ON",
+      "start": "2016-07",
+      "end": "2018-05",
+      "start_raw": "Jul 2016",
+      "end_raw": "May 2018",
+      "line": 22,
+      "bullets": [
+        {
+          "line": 24,
+          "text": "Cleaned and reconciled shipment data for 1,200 daily orders, cutting billing disputes by 22%."
+        },
+        {
+          "line": 25,
+          "text": "Presented monthly operations metrics to leadership using Tableau."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "Example University",
+      "start": "2012-09",
+      "end": "2016-04",
+      "line": 27
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "line": 30,
+      "canonical": true
+    },
+    {
+      "name": "SQL",
+      "line": 30,
+      "canonical": true
+    },
+    {
+      "name": "R",
+      "line": 30,
+      "canonical": true
+    },
+    {
+      "name": "Power BI",
+      "line": 31,
+      "canonical": true
+    },
+    {
+      "name": "Tableau",
+      "line": 31,
+      "canonical": true
+    },
+    {
+      "name": "Excel",
+      "line": 31,
+      "canonical": true
+    },
+    {
+      "name": "Airflow",
+      "line": 31,
+      "canonical": true
+    },
+    {
+      "name": "Git",
+      "line": 31,
+      "canonical": true
+    },
+    {
+      "name": "pandas",
+      "line": 32,
+      "canonical": true
+    },
+    {
+      "name": "NumPy",
+      "line": 32,
+      "canonical": true
+    },
+    {
+      "name": "scikit-learn",
+      "line": 32,
+      "canonical": true
+    },
+    {
+      "name": "Snowflake",
+      "line": 32,
+      "canonical": true
+    },
+    {
+      "name": "SQL Server",
+      "line": 32,
+      "canonical": true
+    },
+    {
+      "name": "PostgreSQL",
+      "line": 32,
+      "canonical": true
+    },
+    {
+      "name": "Statistics",
+      "line": 33,
+      "canonical": true
+    },
+    {
+      "name": "Forecasting",
+      "line": 33,
+      "canonical": true
+    },
+    {
+      "name": "A/B Testing",
+      "line": 33,
+      "canonical": true
+    },
+    {
+      "name": "Data Visualization",
+      "line": 33,
+      "canonical": true
+    },
+    {
+      "name": "ETL",
+      "line": 33,
+      "canonical": true
+    }
+  ],
+  "skills_mentioned": [
+    {
+      "name": "Data Visualization",
+      "line": 4
+    },
+    {
+      "name": "SQL",
+      "line": 5
+    },
+    {
+      "name": "Python",
+      "line": 5
+    },
+    {
+      "name": "Power BI",
+      "line": 5
+    },
+    {
+      "name": "scikit-learn",
+      "line": 9
+    },
+    {
+      "name": "Excel",
+      "line": 11
+    },
+    {
+      "name": "SQL Server",
+      "line": 13
+    },
+    {
+      "name": "Snowflake",
+      "line": 13
+    },
+    {
+      "name": "A/B Testing",
+      "line": 15
+    },
+    {
+      "name": "ETL",
+      "line": 18
+    },
+    {
+      "name": "Airflow",
+      "line": 18
+    },
+    {
+      "name": "Leadership",
+      "line": 25
+    },
+    {
+      "name": "Tableau",
+      "line": 25
+    },
+    {
+      "name": "Statistics",
+      "line": 27
+    },
+    {
+      "name": "R",
+      "line": 30
+    },
+    {
+      "name": "Git",
+      "line": 31
+    },
+    {
+      "name": "pandas",
+      "line": 32
+    },
+    {
+      "name": "NumPy",
+      "line": 32
+    },
+    {
+      "name": "PostgreSQL",
+      "line": 32
+    },
+    {
+      "name": "Forecasting",
+      "line": 33
+    }
+  ],
+  "dates": [
+    {
+      "line": 8,
+      "raw": "Jan 2021",
+      "normalized": "2021-01",
+      "style": "Mon YYYY",
+      "section": "experience"
+    },
+    {
+      "line": 8,
+      "raw": "Present",
+      "normalized": "present",
+      "style": "present",
+      "section": "experience"
+    },
+    {
+      "line": 17,
+      "raw": "Jun 2018",
+      "normalized": "2018-06",
+      "style": "Mon YYYY",
+      "section": "experience"
+    },
+    {
+      "line": 17,
+      "raw": "Dec 2020",
+      "normalized": "2020-12",
+      "style": "Mon YYYY",
+      "section": "experience"
+    },
+    {
+      "line": 23,
+      "raw": "Jul 2016",
+      "normalized": "2016-07",
+      "style": "Mon YYYY",
+      "section": "experience"
+    },
+    {
+      "line": 23,
+      "raw": "May 2018",
+      "normalized": "2018-05",
+      "style": "Mon YYYY|Month YYYY",
+      "section": "experience"
+    },
+    {
+      "line": 28,
+      "raw": "Sep 2012",
+      "normalized": "2012-09",
+      "style": "Mon YYYY",
+      "section": "education"
+    },
+    {
+      "line": 28,
+      "raw": "Apr 2016",
+      "normalized": "2016-04",
+      "style": "Mon YYYY",
+      "section": "education"
+    },
+    {
+      "line": 38,
+      "raw": "2022",
+      "normalized": "2022",
+      "style": "YYYY",
+      "section": "certifications"
+    }
+  ]
+}
